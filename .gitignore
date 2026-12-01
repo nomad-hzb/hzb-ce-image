@@ -164,6 +164,7 @@ cython_debug/
 
 # TLS certificates
 tls/
+certs/
 
 #pycharm
 .idea/
