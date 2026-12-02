@@ -50,9 +50,8 @@ jupyter = [
     #'baybe',
     'lmfit',
     'jupyterlab_h5web',
-    'jupyterlab>4.0',
-    'xraylarch',
-    'seaborn', # 'jupyterhub<5','oauthenticator<16'
+    #'jupyterlab>4.0',
+    #'xraylarch',
     'jupyter-events',
 ]
 
